@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Roblox 極致選美大賽 - The Sweetest Beauty Pageant</title>
+    <!-- Import Google Fonts: 'Outfit' for headings, 'Noto Sans TC' for text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Outfit:wght@500;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Emojis Container -->
+    <div id="emoji-container"></div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header">
+        <div class="logo">
+            <img src="Roblox(App_Icon).png" alt="Roblox Logo" class="roblox-icon">
+            <span data-i18n="logo_text">Roblox Sweet Beauty</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#intro" data-i18n="nav_intro">活動簡介</a>
+            <a href="#leaderboard" data-i18n="nav_leaderboard">歷屆殿堂</a>
+            <a href="#timeline" data-i18n="nav_timeline">賽事流程</a>
+            <a href="#location" data-i18n="nav_location">秘境地點</a>
+            <button id="lang-toggle" class="lang-toggle-btn">ENG / 中文</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="glow-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero_title">打破常規<br><span class="highlight">最甜度爆表</span> 的視覺衝擊</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">尋找造型最出眾、散發最甜美糖果氣息的Roblox選手！展現你的獨特魅力，贏得無上榮耀！</p>
+            <a href="https://www.roblox.com/games/15101393044/Dress-To-Impress" target="_blank" class="cta-button" id="main-cta" data-i18n="cta_button">立即報名</a>
+        </div>
+        <div class="floating-elements">
+            <!-- Decorative elements via CSS -->
+            <div class="bubble b1"></div>
+            <div class="bubble b2"></div>
+            <div class="bubble b3"></div>
+        </div>
+    </section>
+
+    <!-- Highlights Section -->
+    <section id="highlights" class="section-container">
+        <h2 class="section-heading" data-i18n="highlights_heading">精彩瞬間</h2>
+        <div class="highlights-grid">
+            <div class="highlight-item glass-panel">
+                <div class="img-wrapper-highlight">
+                    <img src="dress01.png" alt="Highlight 1" class="fade-img-1">
+                    <img src="dress04.png" alt="Highlight 4" class="fade-img-2">
+                </div>
+                <p class="highlight-slogan" data-i18n="highlight_s1">⭐ 你準備好成為頂尖模特了嗎?</p>
+            </div>
+            <div class="highlight-item glass-panel">
+                <div class="img-wrapper-highlight">
+                    <img src="dress02.png" alt="Highlight 2" class="fade-img-1">
+                    <img src="dress05.png" alt="Highlight 5" class="fade-img-2">
+                </div>
+                <p class="highlight-slogan" data-i18n="highlight_s2">🍿 為你最喜歡的主角投票!</p>
+            </div>
+            <div class="highlight-item glass-panel">
+                <div class="img-wrapper-highlight">
+                    <img src="dress03.png" alt="Highlight 3" class="fade-img-1">
+                    <img src="dress06.png" alt="Highlight 6" class="fade-img-2">
+                </div>
+                <p class="highlight-slogan" data-i18n="highlight_s3">💃 在跑道上使用姿勢來炫耀你的服裝!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Introduction -->
+    <section id="intro" class="section-container">
+        <h2 class="section-heading" data-i18n="intro_heading">活動內容</h2>
+        <div class="intro-box glass-panel">
+            <div class="intro-text">
+                <h3 data-i18n="intro_sub">Roblox 選美大賽</h3>
+                <p data-i18n="intro_p1">我們將選出<strong>最甜美</strong>、<strong>造型最出眾</strong>、<strong>表情像大便一樣令人驚豔</strong>的極致選手！</p>
+                <p data-i18n="intro_p2">這不是一場普通的選美。在這裡，越是甜度爆表、越是充滿糖果色彩，就越能奪得評審的目光。前三名優秀選手將獲得專屬的榮耀獎盃以及<strong>高額總獎金</strong>！</p>
+                <div class="prize-pool-container">
+                    <p class="prize-text" data-i18n="prize_focus">💰 金額最高可達 <span class="prize-highest">1,000,000</span> 美金！</p>
+                    <div class="continuous-fireworks"></div>
+                    <div class="continuous-fireworks fw-2"></div>
+                </div>
+                <p class="event-date">⏳ <span data-i18n="event_date_label">決戰時間：</span><span class="highlight-date">2026年9月1日</span></p>
+                <p class="event-org" data-i18n="event_org">🏢 主辦單位：Roblox 宇宙視覺美學委員會</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leaderboard -->
+    <section id="leaderboard" class="section-container">
+        <h2 class="section-heading" data-i18n="leaderboard_heading">歷屆名人堂</h2>
+        <p class="section-desc" data-i18n="leaderboard_desc">看看過去那些震撼全場的傳奇佳麗</p>
+        <div class="podium-grid">
+            
+            <!-- 2nd Place -->
+            <div class="rank-card rank-second glass-panel">
+                <div class="badge rank-2" data-i18n="rank_2_badge">🥈 第2名</div>
+                <div class="img-wrapper">
+                    <img src="mean 02.jpg" alt="Second Place Winner">
+                </div>
+                <div class="rank-info">
+                    <h4 data-i18n="rank_2_name">粉色彗星</h4>
+                    <p><span data-i18n="pop_score">超人氣值：</span><span class="stat">9,842</span></p>
+                    <p><span data-i18n="vote_score">支持票數：</span><span class="stat">35,102</span> <span data-i18n="votes_label">票</span></p>
+                </div>
+            </div>
+
+            <!-- 1st Place -->
+            <div class="rank-card rank-first glass-panel">
+                <div class="badge rank-1" data-i18n="rank_1_badge">🏆 第1名</div>
+                <div class="img-wrapper">
+                    <img src="mean 01.jpg" alt="First Place Winner">
+                </div>
+                <div class="rank-info">
+                    <h4 data-i18n="rank_1_name">寶貝甜心</h4>
+                    <p><span data-i18n="pop_score">超人氣值：</span><span class="stat highlight-stat">15,999</span></p>
+                    <p><span data-i18n="vote_score">支持票數：</span><span class="stat">78,550</span> <span data-i18n="votes_label">票</span></p>
+                </div>
+            </div>
+
+            <!-- 3rd Place -->
+            <div class="rank-card rank-third glass-panel">
+                <div class="badge rank-3" data-i18n="rank_3_badge">🥉 第3名</div>
+                <div class="img-wrapper">
+                    <img src="mean 03.jpg" alt="Third Place Winner">
+                </div>
+                <div class="rank-info">
+                    <h4 data-i18n="rank_3_name">方塊精靈</h4>
+                    <p><span data-i18n="pop_score">超人氣值：</span><span class="stat">7,230</span></p>
+                    <p><span data-i18n="vote_score">支持票數：</span><span class="stat">22,400</span> <span data-i18n="votes_label">票</span></p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Event Timeline -->
+    <section id="timeline" class="section-container">
+        <h2 class="section-heading" data-i18n="timeline_heading">賽事流程</h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-panel">
+                    <h3 data-i18n="t1_title">報名開跑</h3>
+                    <p class="timeline-date">2026/06/01 - 2026/06/30</p>
+                    <p data-i18n="t1_desc">提交你的 Roblox 角色造型截圖與甜度爆表的理念說明，成功送出即具備參賽資格。</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-panel">
+                    <h3 data-i18n="t2_title">海選淘汰賽 (線上投票)</h3>
+                    <p class="timeline-date">2026/07/15 - 2026/08/01</p>
+                    <p data-i18n="t2_desc">開放全球玩家進行人氣投票，選出甜度最高的前 50 強。</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content glass-panel">
+                    <h3 data-i18n="t3_title">決戰地角天涯</h3>
+                    <p class="timeline-date">2026/09/01 決賽日</p>
+                    <p data-i18n="t3_desc">晉級者將於世界盡頭的布維島舞台進行終極走秀，由評審團選出前三名並頒發獎盃與高額獎金！</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location (Google Maps) -->
+    <section id="location" class="section-container">
+        <h2 class="section-heading" data-i18n="loc_heading">決賽秘境地點</h2>
+        <p class="section-desc" data-i18n="loc_desc">為了彰顯最頂級的冰冷與孤高，我們選擇了地表最冷門、最偏遠的無人島：<strong>布維島 (Bouvet Island)</strong></p>
+        
+        <div class="map-3d-wrapper">
+            <div class="map-container glass-panel">
+                <div class="tech-hologram-border">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11394.025255476685!2d3.351475149999999!3d-54.423199850000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475f4d8eabf8f04b%3A0xc66c1f173b9845d2!2sBouvet%20Island!5e1!3m2!1sen!2stw!4v1712903254944!5m2!1sen!2stw" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="hologram-scanline"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <h2 data-i18n="footer_title">Roblox 選美大賽委員會</h2>
+            <p><span data-i18n="footer_contact">聯絡信箱: </span><a href="mailto:contact@roblox-abstract-beauty.com">contact@roblox-abstract-beauty.com</a></p>
+            <div class="footer-links">
+                <a href="https://www.missglobalcity.org/entername.htm" target="_blank" data-i18n="footer_link1">參考合作單位</a> | 
+                <a href="#" data-i18n="footer_link2">隱私權政策</a> | 
+                <a href="#" data-i18n="footer_link3">服務條款</a>
+            </div>
+            <p class="copyright">&copy; 2026 Roblox Universe. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Ad Popup Container -->
+    <div id="popup-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
